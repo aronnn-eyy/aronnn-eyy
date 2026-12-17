@@ -87,16 +87,26 @@ My goal is to build solutions that are useful, accessible, and dependable — fr
 
 ## Connect With Me
 
-<div align="center">
-
-| Contact | Details |
-|:--|:--|
-| **Email** | [developer@asas-dev.abrdns.com](mailto:developer@asas-dev.abrdns.com) |
-| **WhatsApp** | [+63 956 408 5613](https://wa.me/639564085613) |
-| **GitHub** | [github.com/aronnn-eyy](https://github.com/aronnn-eyy) |
-| **Website** | [asas-development.wuaze.com](https://asas-development.wuaze.com/) |
-
-</div>
+<table width="100%">
+  <tr>
+    <th width="16%" align="left">Contact</th>
+    <th width="34%" align="left">Details</th>
+    <th width="16%" align="left">Contact</th>
+    <th width="34%" align="left">Details</th>
+  </tr>
+  <tr>
+    <td><strong>Email</strong></td>
+    <td><a href="mailto:developer@asas-dev.abrdns.com">developer@asas-dev.abrdns.com</a></td>
+    <td><strong>GitHub</strong></td>
+    <td><a href="https://github.com/aronnn-eyy">github.com/aronnn-eyy</a></td>
+  </tr>
+  <tr>
+    <td><strong>WhatsApp</strong></td>
+    <td><a href="https://wa.me/639564085613">+63 956 408 5613</a></td>
+    <td><strong>Website</strong></td>
+    <td><a href="https://asas-development.wuaze.com/">asas-development.wuaze.com</a></td>
+  </tr>
+</table>
 
 ---
 
