@@ -27,34 +27,38 @@ I use this GitHub profile to share my development work, explore new technologies
 - 💬 Working on communication and chat-system projects.
 - 🤖 Exploring AI-related tools and development experiments.
 
-## Featured Projects
-
-| Project | Description | Language shown on GitHub |
-|:--|:--|:--|
-| [A-RemoteVanced](https://github.com/aronnn-eyy/A-RemoteVanced) | Web-designed remote desktop project. | PHP |
-| [A-CHAT-System](https://github.com/aronnn-eyy/A-CHAT-System) | Chat-system project. | PHP |
-| [Android-BuilderVIEW](https://github.com/aronnn-eyy/Android-BuilderVIEW) | Android builder/view project. | Kotlin |
-| [.rtc-mobile-app](https://github.com/aronnn-eyy/.rtc-mobile-app) | Mobile application project. | CSS |
-| [AI-Lab-by-ASAS-Development](https://github.com/aronnn-eyy/AI-Lab-by-ASAS-Development) | AI-focused development project. | See repository |
-| [ASAS-Development](https://github.com/aronnn-eyy/ASAS-Development) | ASAS Development project repository. | See repository |
-| [ASAS-StoreBusiness](https://github.com/aronnn-eyy/ASAS-StoreBusiness) | Store and business system project. | See repository |
-| [ASAS-POS](https://github.com/aronnn-eyy/ASAS-POS) | Point-of-sale project. | See repository |
-| [STP-Project](https://github.com/aronnn-eyy/STP-Project) | PHP project. | PHP |
-
-> Project summaries are based on the repository names and the GitHub profile information available. Visit each repository for its current features, documentation, and setup instructions.
-
-## Tools & Technologies
+## Platforms & Tools
 
 <div align="center">
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css3&logoColor=white)
+### Development Environment
+
+![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+
+### Languages & Web Technologies
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+
+### Database & Backend Services
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+### Virtualization & Security Lab
+
+![VMware](https://img.shields.io/badge/VMware_Workstation-607078?style=for-the-badge&logo=vmware&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 
 </div>
 
-*Technologies vary between projects. Check the individual repositories for their exact stacks and dependencies.*
+*These are the development platforms, languages, and tools used or explored across my projects and local development environment. Individual project requirements may differ.*
 
 ## My Development Approach
 
