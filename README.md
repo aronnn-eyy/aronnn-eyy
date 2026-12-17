@@ -1,31 +1,37 @@
 <div align="center">
 
-<img src="https://github.com/aronnn-eyy.png" width="150" alt="ASAS Development profile logo" />
+<img src="assets/BANNER-Official.webp" alt="ASAS Development — Innovative Solutions. Reliable Support." width="100%" />
 
-# ASAS Development 👋
+# ASAS Development
 
-**Independent software development · Web systems · Business tools · Application projects**
+### Innovative Solutions. Reliable Support.
 
-[![Website](https://img.shields.io/badge/Visit%20Website-ASAS%20Development-1677D2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asas-development.wuaze.com/)
-[![GitHub](https://img.shields.io/badge/GitHub-aronnn--eyy-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aronnn-eyy)
+**Software Development · Web Systems · Business Solutions · Technical Support**
+
+[![Website](https://img.shields.io/badge/WEBSITE-ASAS%20DEVELOPMENT-0875E1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asas-development.wuaze.com/)
+[![GitHub](https://img.shields.io/badge/GITHUB-aronnn--eyy-171717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aronnn-eyy)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT-0875E1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:developer@asas-dev.abrdns.com)
 
 </div>
 
 ---
 
-## About Me
+## About ASAS Development
 
-Hi! I'm **Aron**, the developer behind **ASAS Development**. I build and improve practical digital solutions, from PHP-based web systems and business tools to mobile and experimental projects.
+**ASAS Development** is the personal development brand and project workspace of **Aron Niegos**. I create and improve practical digital solutions, combining software development, web technologies, business applications, and creative media.
 
-I use this GitHub profile to share my development work, explore new technologies, and continuously improve the projects I'm building.
+My goal is to build solutions that are useful, accessible, and dependable — from everyday business workflows to custom web-based systems.
 
-## What I'm Working On
+## What I Do
 
-- 🖥️ Developing web-based systems and tools using PHP.
-- 🧾 Building business-focused applications, including store and point-of-sale projects.
-- 📱 Exploring Android and mobile application development.
-- 💬 Working on communication and chat-system projects.
-- 🤖 Exploring AI-related tools and development experiments.
+| Area | Focus |
+|:--|:--|
+| **Web Development** | PHP-based websites, responsive interfaces, and web applications. |
+| **Business Solutions** | Store management, point-of-sale workflows, records, and business tools. |
+| **Application Development** | Utility applications and experiments across desktop and mobile environments. |
+| **Automation & Integration** | Connecting services, APIs, spreadsheets, and data workflows. |
+| **Creative & Media Editing** | Graphic design, visual assets, video editing, and digital content. |
+| **Technical Support** | Software setup, troubleshooting, system configuration, and technical assistance. |
 
 ## Platforms & Tools
 
@@ -40,6 +46,13 @@ I use this GitHub profile to share my development work, explore new technologies
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+### Languages & Web Technologies
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
 ### Design & Media Editing
 
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
@@ -47,13 +60,6 @@ I use this GitHub profile to share my development work, explore new technologies
 ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF?style=for-the-badge&logo=adobepremierepro&logoColor=white)
 ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF?style=for-the-badge&logo=adobeaudition&logoColor=white)
 ![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white)
-
-### Languages & Web Technologies
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ### Database & Data Management
 
@@ -69,27 +75,35 @@ I use this GitHub profile to share my development work, explore new technologies
 
 </div>
 
-*These are the development platforms, languages, and tools used or explored across my projects and local development environment. Individual project requirements may differ.*
+*Tools and technologies shown represent platforms I use or work with across my development and creative projects. Specific tools and integrations vary by project.*
 
-## My Development Approach
+## How I Work
 
-- Build solutions around practical needs.
-- Keep interfaces clear and easy to use.
-- Prefer maintainable, understandable code.
-- Improve through testing, feedback, and iteration.
-- Keep project documentation useful and straightforward.
+- **Practical first:** focus on solving real needs with useful features.
+- **Clear experiences:** keep interfaces organized, consistent, and easy to navigate.
+- **Maintainable solutions:** favor understandable code and structured implementation.
+- **Continuous improvement:** refine projects through testing, feedback, and learning.
+- **Reliable support:** value clear communication, troubleshooting, and documentation.
 
-## Find Me Online
+## Connect With Me
 
-- 🌐 **Website:** [asas-development.wuaze.com](https://asas-development.wuaze.com/)
-- 💻 **GitHub:** [github.com/aronnn-eyy](https://github.com/aronnn-eyy)
+<div align="center">
+
+| Contact | Details |
+|:--|:--|
+| **Email** | [developer@asas-dev.abrdns.com](mailto:developer@asas-dev.abrdns.com) |
+| **WhatsApp** | [+63 956 408 5613](https://wa.me/639564085613) |
+| **GitHub** | [github.com/aronnn-eyy](https://github.com/aronnn-eyy) |
+| **Website** | [asas-development.wuaze.com](https://asas-development.wuaze.com/) |
+
+</div>
 
 ---
 
 <div align="center">
 
-**Thanks for visiting ASAS Development!**
+**Thank you for visiting ASAS Development.**
 
-*Building, learning, and improving — one project at a time.*
+*Building, learning, and improving — one solution at a time.*
 
 </div>
