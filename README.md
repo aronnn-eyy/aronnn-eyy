@@ -1,7 +1,5 @@
 <div align="center">
-
-# ASAS Development
-
+  
 ### Innovative Solutions. Reliable Support.
 
 **Software Development · Web Systems · Business Solutions · Technical Support**
