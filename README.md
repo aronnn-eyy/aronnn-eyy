@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/BANNER-Official.webp" alt="ASAS Development — Innovative Solutions. Reliable Support." width="100%" />
-
 # ASAS Development
 
 ### Innovative Solutions. Reliable Support.
